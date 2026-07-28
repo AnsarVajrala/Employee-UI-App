@@ -1,0 +1,12 @@
+import Header from "./components/Header";
+
+function App() {
+
+  return (
+    <div>
+      <Header title="Employee Management System" companyName="ABC Technology"/>
+    </div>
+  )
+}
+
+export default App
